@@ -1,0 +1,2 @@
+# large coefficient files: do not diff or delta-compress
+chi_*/**/*.json -diff -delta
