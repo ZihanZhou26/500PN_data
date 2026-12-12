@@ -1,0 +1,69 @@
+{
+ "chi": "0.4",
+ "ell": 3,
+ "m": 3,
+ "files": [
+  {
+   "file": "nu.json",
+   "bytes": 13312358,
+   "nonzero_coefficients": 560,
+   "highest_power_computed": 560,
+   "sha256": "f494886ea260db2ccd66726dc1de45be727752046812f7a5cd29fe00ba109381"
+  },
+  {
+   "file": "eigenvalue.json",
+   "bytes": 1516067,
+   "nonzero_coefficients": 561,
+   "highest_power_computed": 560,
+   "sha256": "08251574e8b6ad9798ed63c3c0cbf04468310aadf3ba32183073619c7e9271f8"
+  },
+  {
+   "file": "f.json",
+   "bytes": 24704645,
+   "nonzero_coefficients": 1000,
+   "highest_power_computed": 1000,
+   "sha256": "8986d2cb8c1aefde55be11114b27a1ed4092c39a05753a91726aa72aea6dc541"
+  },
+  {
+   "file": "delta.json",
+   "bytes": 2875719,
+   "nonzero_coefficients": 333,
+   "highest_power_computed": 1000,
+   "sha256": "fbcdbe65253d75cda4aa7b69441d4b759acdef9881d25782b87480efd4e76f27"
+  },
+  {
+   "file": "f_tilde.json",
+   "bytes": 24157050,
+   "nonzero_coefficients": 1000,
+   "highest_power_computed": 1000,
+   "sha256": "cbfd9678ae4c7c5e1b750f1649d2dc05d18df329cd103e58532c8e043333a1de"
+  },
+  {
+   "file": "delta_tilde.json",
+   "bytes": 2875449,
+   "nonzero_coefficients": 333,
+   "highest_power_computed": 1000,
+   "sha256": "16137dd7a177833736f056ce9e070c8e65355994a5825df18e27b9fca319bcd9"
+  },
+  {
+   "file": "mst_ratio.json",
+   "bytes": 3013071,
+   "nonzero_coefficients": 335,
+   "highest_power_computed": 334,
+   "sha256": "c6406f1e8d40c4a6c5510823b8ac430d94c617ee71984a9d5e0c579498d44dad"
+  }
+ ],
+ "checks_against_complex_series": [
+  {
+   "prime": "2305843009213693951",
+   "coefficients_compared": 4004,
+   "passed": true
+  },
+  {
+   "prime": "2305843009213693921",
+   "coefficients_compared": 4004,
+   "passed": true
+  }
+ ],
+ "seconds": 59.8
+}
